@@ -719,6 +719,13 @@ const INITIAL_HUB_DATA = {
       "isNewlyAdded": true
     },
     {
+      "id": "e27-13",
+      "title": "PUBG: BATTLEGROUNDS",
+      "genre": "Battle Royale",
+      "sub": "KRAFTON",
+      "isNewlyAdded": true
+    },
+    {
       "id": "e27-12",
       "title": "?",
       "genre": "",
