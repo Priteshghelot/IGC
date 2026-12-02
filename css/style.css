@@ -4944,6 +4944,109 @@ button {
   }
 }
 
+/* =====================================================================
+   EWC27 & ENC27 VERTICAL POSTER GAME CARDS (GODLIKE.IN STYLE)
+   ===================================================================== */
+.ewc27-game-card.ewc27-poster-card {
+  min-width: 195px;
+  max-width: 215px;
+  height: 280px;
+  padding: 0;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #0b1120;
+  border: 1.5px solid rgba(255, 255, 255, 0.16);
+  justify-content: flex-end;
+  cursor: pointer;
+}
+
+.ewc27-poster-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ewc27-game-card.ewc27-poster-card:hover .ewc27-poster-img {
+  transform: scale(1.06);
+}
+
+.ewc27-game-card.ewc27-poster-card .ewc27-card-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  margin-top: auto;
+  padding: 2.6rem 0.85rem 0.95rem;
+  background: linear-gradient(to top, rgba(6, 9, 20, 0.96) 28%, rgba(6, 9, 20, 0.72) 68%, transparent 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.ewc27-game-card.ewc27-poster-card .ewc27-game-name {
+  color: #ffffff;
+  font-size: 1.05rem;
+  font-weight: 900;
+  letter-spacing: 0.03em;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.85);
+}
+
+.ewc27-game-card.ewc27-poster-card .ewc27-game-sub {
+  color: #38bdf8;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.ewc27-game-card.ewc27-poster-card .ewc27-game-genre {
+  color: #cbd5e1;
+  font-size: 0.72rem;
+}
+
+.ewc27-game-card.ewc27-poster-card .ewc27-card-badge {
+  z-index: 3;
+}
+
+.ewc27-game-card.ewc27-mystery-card {
+  min-width: 195px;
+  max-width: 215px;
+  height: 280px;
+  border-radius: 18px;
+  background: linear-gradient(145deg, rgba(44, 22, 82, 0.94), rgba(16, 18, 48, 0.98));
+  border: 1.5px dashed rgba(255, 78, 205, 0.45);
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.ewc27-game-card.ewc27-mystery-card .ewc27-mystery-q {
+  color: #ffffff;
+  font-size: 3.6rem;
+  text-shadow: 0 0 26px rgba(255, 78, 205, 0.65);
+}
+
+.ewc27-game-card.ewc27-mystery-card .ewc27-game-sub {
+  color: #f472b6;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  margin-top: 0.35rem;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .ewc27-game-card.ewc27-poster-card,
+  .ewc27-game-card.ewc27-mystery-card {
+    min-width: 0;
+    max-width: none;
+    height: 220px;
+  }
+}
+
 @media (max-width: 600px) {
   #club-page-header-card {
     padding: 1.15rem 1rem;

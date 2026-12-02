@@ -2090,12 +2090,34 @@ class CleanEsportsHub {
     }, 120);
   }
 
+  getGamePosterUrl(title) {
+    const t = String(title || "").toLowerCase();
+    if (t.includes("valorant")) return "images/games/valorant.jpg";
+    if (t.includes("fatal fury")) return "images/games/fatalfury.jpg";
+    if (t.includes("chess")) return "images/games/chess.jpg";
+    if (t.includes("dota")) return "images/games/dota2.jpg";
+    if (t.includes("league of legends") || t.includes("lol")) return "images/games/lol.jpg";
+    if (t.includes("street fighter")) return "images/games/sf6.jpg";
+    if (t.includes("counter strike") || t.includes("cs2")) return "images/games/cs2.jpg";
+    if (t.includes("bgmi") || t.includes("pubg mobile")) return "images/games/bgmi.jpg";
+    if (t.includes("pubg")) return "images/games/pubg.jpg";
+    if (t.includes("tekken")) return "images/games/tekken8.jpg";
+    if (t.includes("ea sports fc") || t.includes("fc ")) return "images/games/eafc.jpg";
+    if (t.includes("call of duty") || t.includes("codm")) return "images/games/codm.jpg";
+    if (t.includes("free fire")) return "images/games/freefire.jpg";
+    if (t.includes("mlbb") || t.includes("mobile legends")) return "images/games/mlbb.jpg";
+    return "";
+  }
+
   renderEnc27Games() {
     const track = document.getElementById("enc27-games-track");
     if (!track) return;
     const items = this.getActiveEnc27Rosters();
-    track.innerHTML = items.map(r => `
-      <div class="ewc27-game-card enc27-game-card-clickable" onclick="window.cleanHub && window.cleanHub.openEnc27Game('${this.escapeHtml(r.title)}')" title="View ${this.escapeHtml(r.title)} Roster on ENC27">
+    track.innerHTML = items.map(r => {
+      const poster = this.getGamePosterUrl(r.title);
+      return `
+      <div class="ewc27-game-card enc27-game-card-clickable ${poster ? "ewc27-poster-card" : ""}" onclick="window.cleanHub && window.cleanHub.openEnc27Game('${this.escapeHtml(r.title)}')" title="View ${this.escapeHtml(r.title)} Roster on ENC27">
+        ${poster ? `<img src="${poster}" alt="${this.escapeHtml(r.title)}" class="ewc27-poster-img" loading="lazy">` : ""}
         <div class="ewc27-card-content">
           <h3 class="ewc27-game-name">${this.escapeHtml(r.title)}</h3>
           ${r.status ? `<span class="ewc27-game-sub">${this.escapeHtml(r.status)}</span>` : ""}
@@ -2103,7 +2125,8 @@ class CleanEsportsHub {
         </div>
         ${this.isAdmin ? `<button class="ewc27-card-edit-btn" onclick="event.stopPropagation(); window.cleanHub.openEditEnc27RosterModal('${this.escapeHtml(r.id)}')" title="Edit ENC27 Game">✏️</button>` : ""}
       </div>
-    `).join("");
+    `;
+    }).join("");
   }
 
   renderEnc27Rosters(skipToolbar = false) {
@@ -2322,16 +2345,18 @@ class CleanEsportsHub {
 
     track.innerHTML = games.map(g => {
       const isMystery = String(g.title || "").trim() === "?";
+      const poster = isMystery ? "" : this.getGamePosterUrl(g.title);
       const isHighlighted = g.isNewlyAdded || g.highlight;
       const highlightClass = isHighlighted ? "ewc27-card-highlighted" : "";
       const badgeHtml = isHighlighted ? `<span class="ewc27-card-badge">⭐ REVEALED</span>` : "";
 
       return `
-        <div class="ewc27-game-card enc27-game-card-clickable ${highlightClass}" onclick="window.cleanHub && window.cleanHub.openEwc27ClubRoster('${this.escapeHtml(g.title)}')" title="${isMystery ? "Next EWC27 Game — To Be Revealed" : `View S8UL & GodLike rosters for ${this.escapeHtml(g.title)}`}">
+        <div class="ewc27-game-card enc27-game-card-clickable ${poster ? "ewc27-poster-card" : ""} ${isMystery ? "ewc27-mystery-card" : ""} ${highlightClass}" onclick="window.cleanHub && window.cleanHub.openEwc27ClubRoster('${this.escapeHtml(g.title)}')" title="${isMystery ? "Next EWC27 Game — To Be Revealed" : `View S8UL & GodLike rosters for ${this.escapeHtml(g.title)}`}">
           ${badgeHtml}
+          ${poster ? `<img src="${poster}" alt="${this.escapeHtml(g.title)}" class="ewc27-poster-img" loading="lazy">` : ""}
           <div class="ewc27-card-content">
             <h3 class="ewc27-game-name ${isMystery ? "ewc27-mystery-q" : ""}">${this.escapeHtml(g.title)}</h3>
-            ${g.sub ? `<span class="ewc27-game-sub">${this.escapeHtml(g.sub)}</span>` : ""}
+            ${isMystery ? `<span class="ewc27-game-sub">NEXT GAME REVEAL</span>` : (g.sub ? `<span class="ewc27-game-sub">${this.escapeHtml(g.sub)}</span>` : "")}
             ${g.genre ? `<span class="ewc27-game-genre">${this.escapeHtml(g.genre)}</span>` : ""}
           </div>
           ${this.isAdmin ? `<button class="ewc27-card-edit-btn" onclick="event.stopPropagation(); window.cleanHub.openEditEwc27GameModal('${g.id}')" title="Edit Game">✏️</button>` : ""}
