@@ -2092,20 +2092,20 @@ class CleanEsportsHub {
 
   getGamePosterUrl(title) {
     const t = String(title || "").toLowerCase();
-    if (t.includes("valorant")) return "images/games/valorant.jpg";
-    if (t.includes("fatal fury")) return "images/games/fatalfury.jpg";
-    if (t.includes("chess")) return "images/games/chess.jpg";
-    if (t.includes("dota")) return "images/games/dota2.jpg";
-    if (t.includes("league of legends") || t.includes("lol")) return "images/games/lol.jpg";
-    if (t.includes("street fighter")) return "images/games/sf6.jpg";
-    if (t.includes("counter strike") || t.includes("cs2")) return "images/games/cs2.jpg";
-    if (t.includes("bgmi") || t.includes("pubg mobile")) return "images/games/bgmi.jpg";
-    if (t.includes("pubg")) return "images/games/pubg.jpg";
-    if (t.includes("tekken")) return "images/games/tekken8.jpg";
-    if (t.includes("ea sports fc") || t.includes("fc ")) return "images/games/eafc.jpg";
-    if (t.includes("call of duty") || t.includes("codm")) return "images/games/codm.jpg";
-    if (t.includes("free fire")) return "images/games/freefire.jpg";
-    if (t.includes("mlbb") || t.includes("mobile legends")) return "images/games/mlbb.jpg";
+    if (t.includes("valorant")) return "images/games/valorant.jpg?v=2";
+    if (t.includes("fatal fury")) return "images/games/fatalfury.jpg?v=2";
+    if (t.includes("chess")) return "images/games/chess.jpg?v=2";
+    if (t.includes("dota")) return "images/games/dota2.jpg?v=2";
+    if (t.includes("league of legends") || t.includes("lol")) return "images/games/lol.jpg?v=2";
+    if (t.includes("street fighter")) return "images/games/sf6.jpg?v=2";
+    if (t.includes("counter strike") || t.includes("cs2")) return "images/games/cs2.jpg?v=2";
+    if (t.includes("bgmi") || t.includes("pubg mobile")) return "images/games/bgmi.jpg?v=2";
+    if (t.includes("pubg")) return "images/games/pubg.jpg?v=2";
+    if (t.includes("tekken")) return "images/games/tekken8.jpg?v=2";
+    if (t.includes("ea sports fc") || t.includes("fc ")) return "images/games/eafc.jpg?v=2";
+    if (t.includes("call of duty") || t.includes("codm")) return "images/games/codm.jpg?v=2";
+    if (t.includes("free fire")) return "images/games/freefire.jpg?v=2";
+    if (t.includes("mlbb") || t.includes("mobile legends")) return "images/games/mlbb.jpg?v=2";
     return "";
   }
 

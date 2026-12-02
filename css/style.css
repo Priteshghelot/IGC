@@ -4971,7 +4971,28 @@ button {
 }
 
 .ewc27-game-card.ewc27-poster-card:hover .ewc27-poster-img {
-  transform: scale(1.06);
+  transform: scale(1.07);
+}
+
+.ewc27-game-card.ewc27-poster-card::after {
+  content: "";
+  position: absolute;
+  inset: -40%;
+  background: linear-gradient(120deg, transparent 35%, rgba(255, 255, 255, 0.18) 50%, transparent 65%);
+  transform: translateX(-100%) rotate(15deg);
+  transition: transform 0.65s ease;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.ewc27-game-card.ewc27-poster-card:hover {
+  border-color: rgba(255, 78, 205, 0.7);
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.6), 0 0 22px rgba(255, 42, 133, 0.28);
+  transform: translateY(-5px);
+}
+
+.ewc27-game-card.ewc27-poster-card:hover::after {
+  transform: translateX(100%) rotate(15deg);
 }
 
 .ewc27-game-card.ewc27-poster-card .ewc27-card-content {
