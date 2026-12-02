@@ -2084,10 +2084,7 @@ class CleanEsportsHub {
     this.enc27Filter.q = title || "";
     this.enc27Filter.cat = "ALL";
     this.showEnc27();
-    setTimeout(() => {
-      const target = document.getElementById("enc27-roster-view") || document.getElementById("enc27-roster-toolbar");
-      if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
-    }, 120);
+    window.scrollTo({ top: 0, behavior: "instant" });
   }
 
   getGamePosterUrl(title) {
