@@ -802,32 +802,20 @@ class CleanEsportsHub {
           endDate: "2026-12-13",
           time: "Group Stage: 5:00 PM IST · Playoffs/Finals: 12:00 PM IST (Dec 11–13)",
           prize: "₹75,00,000 INR",
-          teams: "GodLike Esports (Active Participant)",
+          teams: "GodLike Esports (Manya, Admino, Saumay, Spower)",
           location: "Chennai, India",
           liquipediaUrl: "https://liquipedia.net/pubgmobile/Chennai_Esports_Global_Championship/2026"
-        },
-        {
-          title: "Delta Force Invitational 2026",
-          game: "Delta Force",
-          organizer: "Team Jade & TiMi (S-Tier)",
-          startDate: "2026-11-27",
-          endDate: "2026-11-29",
-          time: "16:30 IST (11:00 UTC · 12:00 CET)",
-          prize: "$500,000 USD",
-          teams: "GodLike Esports (2nd · RISE Series Americas S2)",
-          location: "Stockholm, Sweden",
-          liquipediaUrl: "https://liquipedia.net/deltaforce/Delta_Force_Invitational/2026"
         },
         {
           title: "PUBG Global Championship 2026 (PGC 2026)",
           game: "PUBG (PC)",
           organizer: "KRAFTON (S-Tier)",
-          startDate: "2026-12-01",
+          startDate: "2026-12-03",
           endDate: "2026-12-13",
-          time: "Qualifiers: Dec 1–6 (Shanghai) · Finals: Dec 11–13 (İstanbul)",
+          time: "Survival Stage: Dec 3–6, 04:30 PM – 08:00 PM IST · Finals: Dec 11–13",
           prize: "$1,500,000 USD",
-          teams: "GodLike Esports (Qualified · Americas #3)",
-          location: "Shanghai / İstanbul, Türkiye",
+          teams: "GodLike Esports (Haven, Fana, Tny7, Lfp1)",
+          location: "Shanghai, China / İstanbul",
           liquipediaUrl: "https://liquipedia.net/pubg/PUBG_Global_Championship/2026"
         },
         {
@@ -836,21 +824,45 @@ class CleanEsportsHub {
           organizer: "Activision (S-Tier)",
           startDate: "2026-12-04",
           endDate: "2026-12-06",
-          time: "4–6 Dec 2026 (CST / UTC)",
+          time: "Group Stage: Dec 4–6, 2026 (Time TBA)",
           prize: "$500,000 USD",
-          teams: "GodLike Esports (India Representative)",
+          teams: "GodLike (Abhizdada, Prevail, Wxrdenn, Viper, SkullG, Flirt)",
           location: "Mexico City, Mexico",
           liquipediaUrl: "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_World_Championship/2026"
         },
         {
-          title: "Google Play Arena 2026 (BGMI & Free Fire)",
-          game: "BGMI · Free Fire",
+          title: "FC Pro 27 Open",
+          game: "EA SPORTS FC",
+          organizer: "EA (S-Tier)",
+          startDate: "2026-12-07",
+          endDate: "2027-01-25",
+          time: "Group Stage: Dec 7, 2026 (Time TBA)",
+          prize: "$533,000 USD",
+          teams: "GodLike Esports (Charanjot & Rvp Legend)",
+          location: "LAN (Europe)",
+          liquipediaUrl: "https://liquipedia.net/easportsfc/FC_Pro/27/Open"
+        },
+        {
+          title: "UEFA eEURO 2026",
+          game: "eFootball",
+          organizer: "UEFA",
+          startDate: "2026-12-10",
+          endDate: "2026-12-10",
+          time: "Final: Dec 10, 2026 (Time TBA)",
+          prize: "UEFA eEURO Final",
+          teams: "GodLike Esports (Danial & Tomboy)",
+          location: "London, England",
+          liquipediaUrl: "https://godlike.in/schedule"
+        },
+        {
+          title: "Google Play Arena 2026 (BGMI, Free Fire & MLBB)",
+          game: "BGMI · Free Fire · MLBB",
           organizer: "Google Play & NODWIN (B-Tier)",
           startDate: "2026-12-14",
           endDate: "2026-12-20",
-          time: "3:00 PM IST Broadcast · LAN Finals: Dec 19–20",
-          prize: "₹49,00,000 INR (BGMI ₹28L · FF ₹21L)",
-          teams: "GodLike Esports (Invited Partner Club)",
+          time: "MLMS Semi-Finals: Dec 19 · 3:00 PM IST Broadcast",
+          prize: "₹49,00,000+ INR",
+          teams: "GodLike Esports (MLBB, BGMI & Free Fire Rosters)",
           location: "Mumbai, India (Online & LAN)",
           liquipediaUrl: "https://liquipedia.net/pubgmobile/Google_Play_Arena/2026"
         }
@@ -936,7 +948,7 @@ class CleanEsportsHub {
         logo: "images/godlike_logo.png",
         title: "GodLike Esports — Upcoming & Ongoing Tournaments",
         color: "var(--godl-gold)",
-        sub: "Verified Liquipedia schedule for GodLike Esports across BGMI (CEGC & GPA), PUBG PC (PGC), Delta Force, COD Mobile & Free Fire."
+        sub: "Verified godlike.in & Liquipedia schedule across BGMI, PUBG PC (PGC), CODM Worlds, EA FC Pro, UEFA eEURO & MLBB."
       },
       tag: {
         logo: "images/team_apex_logo.avif",
