@@ -2067,10 +2067,10 @@ class CleanEsportsHub {
       { id: "enc-2", no: 2, title: "Valorant", genre: "Tactical FPS", roster: "TBA — South Asia Trials", coach: "", status: "Road to ENC27 — Qualifier Watch", updatedBy: "Pritesh Gehlot" },
       { id: "enc-3", no: 3, title: "Chess", genre: "Strategy / Mind", roster: "TBA — Indian Grandmasters", coach: "", status: "Road to ENC27 — Invited", updatedBy: "Pritesh Gehlot" },
       { id: "enc-4", no: 4, title: "Tekken 8", genre: "Fighting (FGC)", roster: "TBA — India FGC Qualifiers", coach: "", status: "Road to ENC27 — Qualifier Watch", updatedBy: "Pritesh Gehlot" },
-      { id: "enc-5", no: 5, title: "EA SPORTS FC", genre: "Sports Sim", roster: "TBA — India National Selection", coach: "", status: "Road to ENC27 — Qualifier Watch", updatedBy: "Pritesh Gehlot" },
+      { id: "enc-5", no: 5, title: "EA SPORTS FC 27", genre: "Sports Sim", roster: "TBA — India National Selection", coach: "", status: "Road to ENC27 — Qualifier Watch", updatedBy: "Pritesh Gehlot" },
       { id: "enc-6", no: 6, title: "Call of Duty: Mobile", genre: "Mobile FPS", roster: "TBA — India Regional Trials", coach: "", status: "Road to ENC27 — Qualifier Watch", updatedBy: "Pritesh Gehlot" },
       { id: "enc-7", no: 7, title: "Free Fire MAX", genre: "Mobile Battle Royale", roster: "TBA — India Regional Trials", coach: "", status: "Road to ENC27 — Qualifier Watch", updatedBy: "Pritesh Gehlot" },
-      { id: "enc-8", no: 8, title: "MLBB", genre: "Mobile MOBA", roster: "TBA — South Asia Qualifiers", coach: "", status: "Road to ENC27 — Qualifier Watch", updatedBy: "Pritesh Gehlot" }
+      { id: "enc-8", no: 8, title: "Mobile Legends: Bang Bang (MLBB)", genre: "Mobile MOBA", roster: "TBA — South Asia Qualifiers", coach: "", status: "Road to ENC27 — Qualifier Watch", updatedBy: "Pritesh Gehlot" }
     ];
   }
 
@@ -2099,10 +2099,10 @@ class CleanEsportsHub {
     if (t.includes("league of legends") || t.includes("lol")) return "images/games/lol.jpg?v=2";
     if (t.includes("street fighter")) return "images/games/sf6.jpg?v=2";
     if (t.includes("counter strike") || t.includes("cs2")) return "images/games/cs2.jpg?v=2";
-    if (t.includes("bgmi") || t.includes("pubg mobile")) return "images/games/bgmi.jpg?v=2";
+    if (t.includes("bgmi") || t.includes("pubg mobile")) return "images/games/bgmi.jpg?v=3";
     if (t.includes("pubg")) return "images/games/pubg.jpg?v=2";
     if (t.includes("tekken")) return "images/games/tekken8.jpg?v=2";
-    if (t.includes("ea sports fc") || t.includes("fc ")) return "images/games/eafc.jpg?v=2";
+    if (t.includes("ea sports fc") || t.includes("fc ")) return "images/games/eafc.jpg?v=3";
     if (t.includes("call of duty") || t.includes("codm")) return "images/games/codm.jpg?v=2";
     if (t.includes("free fire")) return "images/games/freefire.jpg?v=2";
     if (t.includes("mlbb") || t.includes("mobile legends")) return "images/games/mlbb.jpg?v=2";
